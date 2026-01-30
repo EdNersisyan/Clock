@@ -1,0 +1,21 @@
+body{
+    background: black;
+}
+.container{
+    font-family: 'Orbitron', sans-serif;
+    width: 900px;
+    height: 300px;
+    font-size: 80px;
+    color: rgb(0, 204, 255);
+    position: absolute;
+    left: 2%;
+    top: 15%;
+    text-align: center;
+}
+.clockline{
+    border-spacing: 40px; 
+    text-shadow: 0 0 50px rgb(0, 204, 255),
+                0 0 5px rgba(0, 204, 255, 0.818),
+                0 0 100px rgba(0, 204, 255, 0.646);
+
+}
